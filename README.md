@@ -2,6 +2,7 @@
 DATA5925: Species Distribution Modeling
 
 Repository structure
+```text
 Species-Distribution-Model/
 │
 ├── data/
@@ -15,3 +16,4 @@ Species-Distribution-Model/
 │
 ├── README.md
 └── .gitignore
+```
