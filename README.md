@@ -10,8 +10,10 @@ Species-Distribution-Model/
 │   └── processed/                              # Cleaned/processed files if needed
 │
 ├── notebooks/
-│   ├── 01_eda.ipynb                             # Initial exploratory data analysis
-│   └── 02_logistic_regression_baseline.ipynb    # Baseline Logistic Regression Model  
+│   ├── eda.ipynb                             # Initial exploratory data analysis
+│   ├── logistic_regression_baseline.ipynb    # Baseline Logistic Regression Model  
+│   ├── preprocessing.ipynb                   # Preprocess Data
+│   └── regularised_logistic_regression.ipynb # Regularised Logistic Regression Model
 ├── scripts/                                     # Reusable Python scripts
 │
 ├── README.md
