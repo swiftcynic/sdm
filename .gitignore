@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.DS_Store
+**/.DS_Store
+
+data/raw/
+data/processed/*.npy
+data/processed/submission.csv
+
+venv/
+.ipynb_checkpoints/
